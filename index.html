@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TishPortfolio | Разработчик</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Анимированный фон -->
+    <div class="bg-animation">
+        <div class="bg-shape shape-1"></div>
+        <div class="bg-shape shape-2"></div>
+        <div class="bg-shape shape-3"></div>
+        <div class="bg-shape shape-4"></div>
+    </div>
+
+    <!-- Навигация -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo">Tish<span>Portfolio</span>.</a>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Главная</a></li>
+                <li><a href="#about">Обо мне</a></li>
+                <li><a href="#projects">Проекты</a></li>
+                <li><a href="#contact">Контакты</a></li>
+            </ul>
+            <div class="burger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Главная секция (Hero) -->
+    <section id="home" class="hero">
+        <div class="container hero-content fade-in">
+            <span class="greeting">Привет, я</span>
+            <h1>Tishka</h1>
+            <h2 class="typing-text">Fullstack-Разработчик</h2>
+            <p>Пишу код на Python и C#, создаю сайты на HTML/CSS/JS. Делаю так, чтобы всё работало стабильно и выглядело аккуратно.</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">Мои работы</a>
+                <a href="#contact" class="btn btn-outline">Связаться</a>
+            </div>
+        </div>
+        <a href="#about" class="scroll-down">
+            <i class="fas fa-chevron-down"></i>
+        </a>
+    </section>
+
+    <!-- Секция Обо мне -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title fade-in">Обо мне</h2>
+            <div class="about-content fade-in">
+                <div class="about-text">
+                    <p>Я увлеченный разработчик, который пишет программы и сайты на <strong>Python</strong>, <strong>C#</strong> и веб-технологиях (<strong>HTML, CSS, JavaScript</strong>). Моя цель — создавать полезные и красивые решения, которые работают быстро и надёжно.</p>
+                    <p>Постоянно учусь новому, экспериментирую с технологиями и развиваю свои навыки в разработке программного обеспечения.</p>
+                    
+                    <h3>Мой стек технологий:</h3>
+                    <div class="skills">
+                        <span class="skill-tag"><i class="fab fa-python"></i> Python</span>
+                        <span class="skill-tag"><i class="fas fa-code"></i> C#</span>
+                        <span class="skill-tag"><i class="fab fa-html5"></i> HTML5</span>
+                        <span class="skill-tag"><i class="fab fa-css3-alt"></i> CSS3</span>
+                        <span class="skill-tag"><i class="fab fa-js"></i> JavaScript</span>
+                        <span class="skill-tag"><i class="fab fa-git-alt"></i> Git</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция Проекты -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title fade-in">Мои проекты</h2>
+            <div class="projects-grid">
+                <!-- Проект 1: Android -->
+                <div class="project-card fade-in">
+                    <div class="project-image-wrapper">
+                        <div class="project-emoji">📱</div>
+                        <div class="project-overlay">
+                            <div class="overlay-text">Android App</div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Android Project</h3>
+                        <p>Нативное Android приложение на Kotlin с современным интерфейсом и полной функциональностью.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Kotlin</span>
+                            <span class="tech-tag">Android</span>
+                            <span class="tech-tag">XML</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/TishkaPlay/Android-Totmyanin-Project-2026" class="project-link" target="_blank">
+                                <i class="fab fa-github"></i>
+                                <span>Код</span>
+                            </a>
+                            <a href="https://github.com/TishkaPlay/Android-Totmyanin-Project-2026" class="project-link demo-link" target="_blank">
+                                <i class="fas fa-external-link-alt"></i>
+                                <span>Демо</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Проект 2: C# ISRPO -->
+                <div class="project-card fade-in">
+                    <div class="project-image-wrapper">
+                        <div class="project-emoji">💻</div>
+                        <div class="project-overlay">
+                            <div class="overlay-text">C# Application</div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>ISRPO Project</h3>
+                        <p>Desktop приложение на C# с современным UI и продуманной архитектурой.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">C#</span>
+                            <span class="tech-tag">.NET</span>
+                            <span class="tech-tag">WPF/WinForms</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/TishkaPlay/ISRPO-Totmyanin-Project-2026" class="project-link" target="_blank">
+                                <i class="fab fa-github"></i>
+                                <span>Код</span>
+                            </a>
+                            <a href="https://github.com/TishkaPlay/ISRPO-Totmyanin-Project-2026" class="project-link demo-link" target="_blank">
+                                <i class="fas fa-external-link-alt"></i>
+                                <span>Демо</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Проект 3: Flutter -->
+                <div class="project-card fade-in">
+                    <div class="project-image-wrapper">
+                        <div class="project-emoji">🎨</div>
+                        <div class="project-overlay">
+                            <div class="overlay-text">Flutter App</div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Flutter Application</h3>
+                        <p>Кроссплатформенное мобильное приложение на Flutter/Dart с красивым UI.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Flutter</span>
+                            <span class="tech-tag">Dart</span>
+                            <span class="tech-tag">Mobile</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/TishkaPlay/Flutter-totmyanin-lab6-7" class="project-link" target="_blank">
+                                <i class="fab fa-github"></i>
+                                <span>Код</span>
+                            </a>
+                            <a href="https://github.com/TishkaPlay/Flutter-totmyanin-lab6-7" class="project-link demo-link" target="_blank">
+                                <i class="fas fa-external-link-alt"></i>
+                                <span>Демо</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция Контакты -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title fade-in">Связаться со мной</h2>
+            <div class="contact-content fade-in">
+                <p>Открыт для предложений о работе, фриланс-проектов и просто интересных идей.</p>
+                <div class="contact-links">
+                    <!-- Email - клик копирует -->
+                    <div class="contact-item copyable" data-copy="tikhon42otmyanin@gmail.com">
+                        <i class="fas fa-envelope"></i>
+                        <span>tikhon42otmyanin@gmail.com</span>
+                        <div class="copy-icon">
+                            <i class="far fa-copy"></i>
+                        </div>
+                    </div>
+                    <!-- Telegram -->
+                    <a href="https://t.me/iluyxus" target="_blank" class="contact-item">
+                        <i class="fab fa-telegram"></i>
+                        <span class="contact-link">telegram</span>
+                    </a>
+                    <!-- GitHub -->
+                    <a href="https://github.com/iluyxus" target="_blank" class="contact-item">
+                        <i class="fab fa-github"></i>
+                        <span class="contact-link">github</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Уведомление о копировании -->
+    <div class="toast" id="toast">
+        <div class="toast-icon">
+            <i class="fas fa-check"></i>
+        </div>
+        <div class="toast-content">
+            <span class="toast-title">Скопировано!</span>
+            <span class="toast-email" id="toast-email"></span>
+        </div>
+    </div>
+
+    <!-- Футер -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 TishPortfolio. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
