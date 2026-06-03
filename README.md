@@ -60,7 +60,7 @@ portfolio/
    ```
 2. Перейдите в папку проекта
     ```bash
-    cd my-portfolio
+    cd portfolio
     ```
 3. Откройте `index.html` в браузере
 4. Для разработки удобно использовать **Live Server** в VS Code
